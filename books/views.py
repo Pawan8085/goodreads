@@ -3,7 +3,7 @@ from django.http import HttpResponse
 
 
 def home(request):
-    return HttpResponse("<h2> Goodreads website is wroking!</h2>")
+    return HttpResponse("<h2> Goodreads website is working!</h2>")
 
 
 
