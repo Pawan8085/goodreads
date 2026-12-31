@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-o@#wa(86)c&_be*!pr37!7h=x)cbeigf02+bq&hbu0l^8&evq#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'https://goodreads-66ho.onrender.com/'
+]
 
 
 # Application definition
