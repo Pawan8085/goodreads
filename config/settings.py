@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-o@#wa(86)c&_be*!pr37!7h=x)cbeigf02+bq&hbu0l^8&evq#
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'https://goodreads-66ho.onrender.com/'
+    'goodreads-66ho.onrender.com/'
 ]
 
 
